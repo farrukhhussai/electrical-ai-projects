@@ -45,4 +45,4 @@ Real utility and plant data is rarely public, so each project generates a **synt
 
 ## Contact
 
-📧 f4farrukhhussain@gmail.com · 🌐 [Portfolio](https://farrukhhussai.github.io/farrukhhussain.github.io/)
+📧 f4farrukhhussain@gmail.com · 🌐 [Portfolio](https://farrukhhussai.github.io/)
